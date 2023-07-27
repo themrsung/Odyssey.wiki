@@ -16,6 +16,8 @@ When objects `A` and `B` exist, `Pair{A, B} == Pair{B, A}`.
 
 You can also get the other element by calling `Pair#other(T)`.
 
+A list of all possible permutations of a `List<T>` can be obtained by the static method `Pair#of(List<U>)`.
+
 ## Numbers
 [Numbers](https://github.com/themrsung/Odyssey/blob/master/OdysseyLibs/src/main/java/civitas/celestis/number/Numbers.java)
 contains mathematical utility functions.
@@ -29,6 +31,3 @@ Methods within `Vectors` are usually translations between different coordinate s
 ## Colors
 [Colors](https://github.com/themrsung/Odyssey/blob/master/OdysseyLibs/src/main/java/civitas/celestis/graphics/Colors.java)
 provides extra functionality to `java.awt.Color`.
-
-
-A list of all possible permutations of a `List<T>` can be obtained by the static method `Pair#of(List<U>)`.
