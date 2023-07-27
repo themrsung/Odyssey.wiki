@@ -51,6 +51,12 @@ to calculate its return value.
 
     final Vector2 normalized = v.normalize();
 
+### Rotation
+Vectors can be rotated by providing the amount of rotation in radians as a `double`.
+Positive values translate to counter-clockwise rotation.
+
+    final Vector2 rotated = Vector2.POSITIVE_Y.rotate(Math.toRadians(45));
+
 ### Distance
 The distance between two vectors can be obtained by either calling `Vector2#distance(Vector2)` or `Vector2#distance2(Vector2)`.
 The former returns the actual distance, while the latter returns the squared distance.
