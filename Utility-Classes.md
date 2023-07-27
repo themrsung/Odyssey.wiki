@@ -16,4 +16,4 @@ When objects `A` and `B` exist, `Pair{A, B} == Pair{B, A}`.
 
 You can also get the other element by calling `Pair#other(T)`.
 
-A list of all possible permutations of a `List<T>` can be obtained by the static method `Pair#of`.
+A list of all possible permutations of a `List<T>` can be obtained by the static method `Pair#of(List<U>)`.
