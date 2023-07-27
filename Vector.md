@@ -71,6 +71,7 @@ The squared distance can also be used to check if two vectors are at least some 
 
 ### Rotation
 Vectors can be rotated by use of a rotation quaternion.
+Rotation quaternions can be obtained by a [RotationBuilder](https://github.com/themrsung/Odyssey/wiki/RotationBuilder)
 
     final Quaternion rq; // Obtain a rotation quaternion by using a RotationBuilder
     final Vector v = new Vector(10, 0, 0);
