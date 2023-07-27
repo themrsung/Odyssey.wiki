@@ -3,6 +3,9 @@ Welcome to the Odyssey wiki!
 
 Odyssey is a 3D game engine designed to be as modular as possible.
 
+## Releases
+The current version is `1.0-SNAPSHOT`. (currently in development)
+
 ## Getting Started
 This section is written for novice developers who are new to Java, or game development in general.
 Advanced developers can skip to [Advanced Setup](https://github.com/themrsung/Odyssey/wiki#advanced-setup)
