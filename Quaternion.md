@@ -45,3 +45,9 @@ This is mostly handled automatically by built-in methods,
 and you won't have to deal with actively rotating quaternions unless you're aiming to optimize the engine's base code.
 
 You really shouldn't be listening to my advice if that's the case.
+
+## Constants
+This section lists the predefined constants in `Quaternion`.
+
+- `ZERO = new Quaternion(0, 0, 0, 0)`
+- `IDENTITY = new Quaternion(1, 0, 0, 0)`
