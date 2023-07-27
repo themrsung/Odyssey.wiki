@@ -5,7 +5,8 @@ Odyssey is a 3D game engine designed to be as modular as possible.
 
 ## Getting Started
 This section is written for novice developers who are new to Java, or game development in general.
-Advanced developers can skip to 
+Advanced developers can skip to [Advanced Setup](https://github.com/themrsung/Odyssey/wiki#advanced-setup)
+for a brief version of this.
 
 ## Advanced Setup
 This section is written for advanced developers who just want to get started.
