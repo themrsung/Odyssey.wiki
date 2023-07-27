@@ -24,4 +24,4 @@ Once you have finished building the rotation, simply call `RotationBuilder#build
 This is all designed to be written in one line.
 
     final Vector v = new Vector(1, 2, 3);
-    final Vector p = v.rotate(RotationBuilder.fromAxisAngle(Vector.POSITIVE_Y), Math.toRadians(23).addRollegrees(-11).build());
+    final Vector p = v.rotate(RotationBuilder.fromAxisAngle(Vector.POSITIVE_Y, Math.toRadians(23)).addRollDegrees(-11).build());
