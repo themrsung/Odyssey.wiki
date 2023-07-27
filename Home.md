@@ -14,7 +14,7 @@ for a brief version of this.
 ## Advanced Setup
 This section is written for advanced developers who just want to get started.
 
-Odyssey has a static architecture, and most primary modules are contained within the main class [Odyssey](https://github.com/themrsung/Odyssey/blob/master/OdysseyCore/src/main/java/civitas/celestis/Odyssey.java)
+Odyssey has a static architecture, and most primary modules are contained within the main class [Odyssey](https://github.com/themrsung/Odyssey/blob/master/OdysseyCore/src/main/java/civitas/celestis/Odyssey.java).
 
 The engine can be started by calling `Odyssey#start()`, and can be stopped by calling `Odyssey#stop()`.
 
