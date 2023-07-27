@@ -44,7 +44,7 @@ Don't forget to register your listener.
 In order to call an event to be handled, simply call `EventManager#call(Event)`.
 This will add the event to the event queue, and the dedicated event processing thread will automatically call all registered listeners.
 
-    Odyssey.getEventManager().callEvent(new MyEvent());
+    Odyssey.getEventManager().call(new MyEvent());
 
 ## Priorities
 All handler methods have a [priority](https://github.com/themrsung/Odyssey/blob/master/OdysseyCore/src/main/java/civitas/celestis/event/EventHandler.java),
