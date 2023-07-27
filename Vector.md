@@ -31,7 +31,7 @@ Using the former invokes `Math#sqrt(double)`, which can be computationally costl
     final double magnitude = v.magnitude();
     final double m2 = v.magnitude2();
 
-The squared magnitude it still proportional to the actual magnitude,
+The squared magnitude is still proportional to the actual magnitude,
 and can be used to compare vectors' relative magnitudes.
 
 ### Arithmetic
