@@ -25,7 +25,7 @@ or start with an existing value and use a modifier method.
 This section is a summary of all frequently used methods in `Vector3`.
 
 ### Magnitude
-The magnitude of a vector can be obtained by either calling `Vecto3r#magnitude()` or `Vector3#magnitude2()`.
+The magnitude of a vector can be obtained by either calling `Vector3#magnitude()` or `Vector3#magnitude2()`.
 Using the former invokes `Math#sqrt(double)`, which can be computationally costly.
 
     final double magnitude = v.magnitude();
