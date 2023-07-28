@@ -32,8 +32,6 @@ The engine can be started by calling `Odyssey#start()`, and can be stopped by ca
 
 Module instances can be obtained by the static getter methods in `Odyssey`.
 
-Since all modules are independent, you can also create your own main class with only the modules you want to include.
-
 Happy hacking!
 
 Feel free to contact me if anything goes wrong, or there's a bug in my code.
